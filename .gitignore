@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Logs
+*.log
+uvicorn.err.log
+uvicorn.out.log
+
+# Environment files
+.env
+.env.local
+frontend/.env.local
+
+# Node / Next.js
+node_modules/
+.next/
+frontend/.next/
+out/
+dist/
+build/
+
+# Uploaded/generated files
+backend/uploads/
+backend/outputs/
+uploads/
+outputs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
